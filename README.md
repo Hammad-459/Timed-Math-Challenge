@@ -1,0 +1,1 @@
+A simple math quiz program that generates 10 arithmetic problems for the user to solve. It tracks the user's responses and measures the total time taken to complete the quiz, displaying the result at the end
